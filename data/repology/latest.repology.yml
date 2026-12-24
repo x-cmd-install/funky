@@ -24,3 +24,15 @@
     - MIT
   categories:
     - sysutils
+- repo: vaur
+  srcname: funky-git
+  binname: funky-git
+  visiblename: funky-git
+  version: v3.5.5.r26.g26282cb
+  origversion: v3.5.5.r26.g26282cb-1
+  status: rolling
+  summary: Create directory-specific shell functions
+  maintainers:
+    - peterfrick@aur
+  licenses:
+    - MIT
